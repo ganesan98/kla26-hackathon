@@ -21,7 +21,7 @@ def hex_touches_rect(cx,cy,a,x,y,w,h): #HEX RECTANGLE COLLISION DETECTION FUNCTI
     return True #overlap scenario (all 4 axes ovelap)
 
 def make_shots(areas,a,ox,oy): #find exact [cx,cy]
-    #generate my hexagonal grid
+    #generated my hexagonal grid
     H = math.sqrt(3) * a
     shots = {}
     for x,y,w,h in areas: #finding candidate cols
